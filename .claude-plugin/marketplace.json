@@ -1,0 +1,5 @@
+{
+  "name": "self-compact",
+  "owner": { "name": "CasperClarke" },
+  "plugins": [{ "name": "self-compact", "source": "./" }]
+}
